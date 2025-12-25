@@ -25,5 +25,6 @@ public class Programa02 {
         System.out.println("Sueldo bruto: " + sueldoBruto);
         System.out.println("Descuento ONP: " + descuento);
         System.out.println("Sueldo neto: " + sueldoNeto);
+        System.out.println("Calculo realizado correctamente");
     }
 }
